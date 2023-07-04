@@ -1,4 +1,4 @@
-# 1.0.4
+<divider><h2>1.0.4</h2></divider>
 
 **Version 1.0.4 ist da!**
 
