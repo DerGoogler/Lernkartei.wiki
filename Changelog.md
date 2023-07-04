@@ -1,17 +1,15 @@
 <divider><h2>1.0.4</h2></divider>
 
-**Version 1.0.4 ist da!**
+Many things have been redesigned in this version, e.g. Are there any issues now? The following changes are listed below.
 
-In dieser Version wurde vieles neu gestaltet, u. a. Gibt es jetzt Themen. Folgende Änderungen werden unten auf gelistet.
-
-- Das Design kann jetzt geändert werden zwischen verschieden Farben.
-- Die Gruppen können jetzt wieder heruntergeladen werden.
-- Einige Dependencies wurden auf die neuste Version aktualisiert.
-- Die nativen Interfaces wurden überarbeitet und die Entwicklung zu erleichtern.
-- Von den Gruppen kann man jetzt ein Back-up erstellen.
-- Das Bearbeiten von Gruppen ist jetzt einfacher.
-- Einzelende Karten können jetzt in den Gruppen gelöscht werden.
-- Es wird jetzt die neue API von der [`web-shared-preferences`](https://www.npmjs.com/package/web-shared-preferences) verwendet, um ein best mögliches Erlebnis zu bieten.
-- Performance Verbesserungen
-- Es wurde eine Pagination zu den Karten hinzugefügt, um die Performance zu verbessern.
-- Der „Erstellen“ Button ist jetzt in der oberen Navigationsleiste
+- The design can now be changed between different colors.
+- The groups can now be downloaded again.
+- Some dependencies have been updated to the latest version.
+- The native interfaces have been redesigned to make development easier.
+- Groups can now be backed up.
+- Editing groups is now easier.
+- Individual end cards can now be deleted in groups.
+- It is now using the new API from the [web-shared-preferences](https://www.npmjs.com/package/web-shared-preferences) to provide the best possible experience.
+- Performance improvements
+- Added pagination to maps to improve performance.
+- The "Create" button is now in the top navigation bar
